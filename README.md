@@ -1,1 +1,1 @@
-# World-of-Work-WOW-
+# World-of-Work
